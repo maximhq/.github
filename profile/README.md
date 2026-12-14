@@ -1,4 +1,4 @@
-<img width="1100" height="435" alt="image" src="https://github.com/user-attachments/assets/b4f0a235-3249-4420-b760-b1323b74f236" />
+<img width="1100" height="435" alt="image" src="https://github.com/user-attachments/assets/1a0fac1a-b322-4883-a52f-a4dc5ae95e4e" />
 
 At Maxim AI, we're building the AI infrastructure for enterprises to route, govern, and secure all their AI traffic.
 
